@@ -2,6 +2,10 @@
 
 Play videos in your terminal using Unicode half-block characters (▄) for a unique retro-style visualization.
 
+## Demo
+
+![Rich-Pixel Puppy Example](richpixelpuppy.gif)
+
 ## Installation
 
 ### Prerequisites
